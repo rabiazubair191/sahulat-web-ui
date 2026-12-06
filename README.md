@@ -31,3 +31,6 @@ Sahulat ("One app for everyday services") is a responsive front-end web applicat
 1. Clone or download this repository:
    ```bash
    git clone [https://github.com/rabiazubair191/sahulat-web-ui.git](https://github.com/rabiazubair191/sahulat-web-ui.git)
+
+   ## AI Tools Used
+- **Google Gemini:** Used for debugging assistance, checking responsiveness breakpoints, and structuring the `README.md` documentation.
