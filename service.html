@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Page</title>
+
+      <!-- Bootstrap Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+
+
+    <!-- Google Fonts Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./service.css">
+</head>
+<body>
+    
+
+<!-- Header Starts heree -->
+
+  <header>
+
+    <div class="logo-section">
+
+      <img class="logo-img" src="./assets/logo-img.png" alt="logo-img">
+
+      <div class="logo-textbox">
+
+        <h2 class="logo-name">
+          Sahulat 
+        </h2>
+
+        <p class="logo-para">
+       one app for everyday services
+        </p>
+
+      </div>
+
+    </div>
+
+  
+
+      <nav class="nav-section">
+
+
+         <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="service.html">Service</a>
+        <a class="nav-link" href="booking.html">How it works</a>
+        <a class="nav-link" href="help.html">Help</a>
+
+      </nav>
+
+    <div class="button-group">
+
+    <button class="btn-signin">Sign In</button>
+    <button class="btn-get-started">Get Started</button>
+
+  </div>
+
+    </div>
+
+  </header>
+
+ <!-- Header Ends heree -->
+
+
+ <!-- Service Section Starts heree -->
+
+ <section class="browse-section">
+  <div class="browse-top">
+    <div>
+      <p class="browse-tag">SERVICE CATEGORIES</p>
+      <h2 class="browse-heading">Explore by Category</h2>
+    </div>
+    <p class="browse-subtext">
+      Tap any category card to filter verified service specialists in your neighborhood.
+    </p>
+  </div>
+
+  <div class="category-list">
+ 
+    <div class="category-box">
+      <div class="box-header">
+        <div class="box-icon teal-box">
+          <i class="fa-solid fa-wrench"></i>
+        </div>
+        <span class="arrow-circle">&rarr;</span>
+      </div>
+
+      <h3 class="box-title">Home Services</h3>
+      <p class="box-text">AC repair, electrical works, plumbing &amp; deep home cleaning.</p>
+
+      <div class="box-footer">
+        <span class="expert-count">3 Verified Experts</span>
+        <span class="browse-link">Browse &rarr;</span>
+      </div>
+    </div>
+
+
+    <div class="category-box">
+      <div class="box-header">
+        <div class="box-icon green-box">
+          <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+        <span class="arrow-circle">&rarr;</span>
+      </div>
+
+      <h3 class="box-title">Health</h3>
+      <p class="box-text">Home doctor visits, blood lab sampling &amp; physiotherapy.</p>
+
+      <div class="box-footer">
+        <span class="expert-count">3 Verified Experts</span>
+        <span class="browse-link">Browse &rarr;</span>
+      </div>
+    </div>
+
+ 
+    <div class="category-box">
+      <div class="box-header">
+        <div class="box-icon blue-box">
+          <i class="fa-solid fa-file-invoice-dollar"></i>
+        </div>
+        <span class="arrow-circle">&rarr;</span>
+      </div>
+
+      <h3 class="box-title">Bills &amp; Top-ups</h3>
+      <p class="box-text">Instant electricity, gas, fiber bills &amp; mobile bundles.</p>
+
+      <div class="box-footer">
+        <span class="expert-count">3 Verified Experts</span>
+        <span class="browse-link">Browse &rarr;</span>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="category-box">
+      <div class="box-header">
+        <div class="box-icon yellow-box">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <span class="arrow-circle">&rarr;</span>
+      </div>
+
+      <h3 class="box-title">Education</h3>
+      <p class="box-text">Verified O/A Level, Matric tutors &amp; STEM test prep.</p>
+
+      <div class="box-footer">
+        <span class="expert-count">3 Verified Experts</span>
+        <span class="browse-link">Browse &rarr;</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!-- Service Section Ends heree -->
+
+
+<!-- Directory Section Starts heree -->
+
+ <section class="directory-section">
+  <div class="directory-top">
+    <div>
+      <div class="directory-label-row">
+        <span class="directory-eyebrow">VERIFIED DIRECTORY</span>
+        <span class="json-badge">PROVIDERS.JSON</span>
+      </div>
+      <h2 class="directory-title">Available Service Providers</h2>
+    </div>
+    <p class="provider-count">Showing 12 of 12 providers</p>
+  </div>
+
+  <div class="filter-panel">
+   
+    <div class="filter-group">
+      <label class="filter-label" for="providerSearch">Search Provider or Service</label>
+      <div class="input-with-icon">
+        <i class="fa-solid fa-magnifying-glass input-icon"></i>
+        <input
+          type="text"
+          id="providerSearch"
+          class="text-input"
+          placeholder="Name, skill, or keyword..."
+        >
+      </div>
+    </div>
+
+  
+    <div class="filter-row-two">
+      <div class="filter-group">
+        <label class="filter-label" for="categorySelect">Category</label>
+        <div class="select-wrapper">
+          <select id="categorySelect" class="select-input">
+            <option value="all">All Categories</option>
+            <option value="home">Home Services</option>
+            <option value="health">Health</option>
+            <option value="bills">Bills &amp; Top-ups</option>
+            <option value="education">Education</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="areaSelect">Area Served</label>
+        <div class="input-with-icon">
+          <select id="areaSelect" class="select-input has-right-icon">
+            <option value="all">All Areas</option>
+            <option value="karachi">Karachi</option>
+            <option value="lahore">Lahore</option>
+            <option value="islamabad">Islamabad</option>
+          </select>
+          <i class="fa-solid fa-location-dot right-icon"></i>
+        </div>
+      </div>
+    </div>
+
+    
+    <label class="verified-bar" for="verifiedOnly">
+      <input type="checkbox" id="verifiedOnly" class="verified-checkbox">
+      <span>Verified Only</span>
+    </label>
+
+    <hr class="filter-divider">
+
+ 
+    <div class="quick-pills">
+      <button type="button" class="pill-btn active">All</button>
+      <button type="button" class="pill-btn">Home Services</button>
+      <button type="button" class="pill-btn">Health</button>
+      <button type="button" class="pill-btn">Bills &amp; Top-ups</button>
+      <button type="button" class="pill-btn">Education</button>
+    </div>
+  </div>
+</section>
+
+<!-- Directory Section Ends heree -->
+
+
+
+<!-- Providers Section Starts heree -->
+
+<section class="providers-section">
+  <div class="providers-grid">
+
+    <!-- 1. Ustad Tariq Mahmood -->
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Home Services</span>
+          <span class="status-verified"><i class="fa-regular fa-circle-check"></i> Verified</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">UT</div>
+          <div>
+            <h3 class="provider-name">Ustad Tariq Mahmood</h3>
+            <p class="provider-skill">Split &amp; Inverter AC Repair &amp; Gas Refill</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">4.9</span>
+            <span class="review-count">(184 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 1,500 &ndash; 4,500</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>DHA</span>
+          <span>Clifton</span>
+          <span>PECHS</span>
+          <span>Bahadurabad</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+    <!-- 2. Kamran Electrical & UPS Works -->
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Home Services</span>
+          <span class="status-verified"><i class="fa-regular fa-circle-check"></i> Verified</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">KE</div>
+          <div>
+            <h3 class="provider-name">Kamran Electrical &amp; UPS Works</h3>
+            <p class="provider-skill">Home Wiring, DB Box &amp; Solar/UPS Setup</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">4.8</span>
+            <span class="review-count">(142 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 800 &ndash; 3,500</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>Gulshan-e-Iqbal</span>
+          <span>North Nazimabad</span>
+          <span>PECHS</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+    <!-- 3. SaafGhar Deep Cleaning Crew -->
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Home Services</span>
+          <span class="status-verified"><i class="fa-regular fa-circle-check"></i> Verified</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">SD</div>
+          <div>
+            <h3 class="provider-name">SaafGhar Deep Cleaning Crew</h3>
+            <p class="provider-skill">Sofa, Carpet &amp; Full Home Deep Cleaning</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">4.7</span>
+            <span class="review-count">(96 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 2,500 &ndash; 8,000</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>DHA</span>
+          <span>Clifton</span>
+          <span>Gulshan-e-Iqbal</span>
+          <span>Johar Town</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Health</span>
+          <span class="status-verified"><i class="fa-regular fa-circle-check"></i> Verified</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">DA</div>
+          <div>
+            <h3 class="provider-name">Dr. Ayesha Siddiqui (MBBS, FCPS)</h3>
+            <p class="provider-skill">General Physician &amp; Family Home Consultation</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">4.9</span>
+            <span class="review-count">(230 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 2,000 &ndash; 3,500</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>DHA</span>
+          <span>Clifton</span>
+          <span>PECHS</span>
+          <span>Bahadurabad</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+ 
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Health</span>
+          <span class="status-verified"><i class="fa-regular fa-circle-check"></i> Verified</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">MH</div>
+          <div>
+            <h3 class="provider-name">MediQuick Home Diagnostics</h3>
+            <p class="provider-skill">At-Home Blood Sample &amp; Lab Test Collection</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">4.8</span>
+            <span class="review-count">(310 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 900 &ndash; 5,500</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>Gulshan-e-Iqbal</span>
+          <span>North Nazimabad</span>
+          <span>DHA</span>
+          <span>Clifton</span>
+          <span>F-7</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+ 
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Health</span>
+          <span class="status-standard">Standard</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">RP</div>
+          <div>
+            <h3 class="provider-name">RehabCare Physiotherapy at Home</h3>
+            <p class="provider-skill">Post-Surgery &amp; Back Pain Physiotherapy</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">4.6</span>
+            <span class="review-count">(64 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 2,200 &ndash; 3,000</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>Johar Town</span>
+          <span>DHA</span>
+          <span>Bahadurabad</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+ 
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Bills &amp; Top-ups</span>
+          <span class="status-verified"><i class="fa-regular fa-circle-check"></i> Verified</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">SE</div>
+          <div>
+            <h3 class="provider-name">SahulatPay Express Counter</h3>
+            <p class="provider-skill">Electricity, Gas, Water &amp; PTCL Bill Payment</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">4.9</span>
+            <span class="review-count">(512 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 50 &ndash; 200 (Service Fee)</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>DHA</span>
+          <span>Clifton</span>
+          <span>Gulshan-e-Iqbal</span>
+          <span>North Nazimabad</span>
+          <span>PECHS</span>
+          <span>Johar Town</span>
+          <span>F-7</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+    <!-- 8. Zainab Telecom & Fiber Top-ups -->
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Bills &amp; Top-ups</span>
+          <span class="status-verified"><i class="fa-regular fa-circle-check"></i> Verified</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">ZT</div>
+          <div>
+            <h3 class="provider-name">Zainab Telecom &amp; Fiber Top-ups</h3>
+            <p class="provider-skill">Prepaid Mobile Load, Super Cards &amp; Fiber Top-ups</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">4.8</span>
+            <span class="review-count">(275 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 100 &ndash; 5,000</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>Bahadurabad</span>
+          <span>PECHS</span>
+          <span>Gulshan-e-Iqbal</span>
+          <span>F-7</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+    <!-- 9. E-Sahulat NADRA & Challan Desk -->
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Bills &amp; Top-ups</span>
+          <span class="status-standard">Standard</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">EN</div>
+          <div>
+            <h3 class="provider-name">E-Sahulat NADRA &amp; Challan Desk</h3>
+            <p class="provider-skill">Traffic Challan, Token Tax &amp; Fee Voucher Support</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">4.5</span>
+            <span class="review-count">(89 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 150 &ndash; 500 (Service Fee)</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>North Nazimabad</span>
+          <span>Gulshan-e-Iqbal</span>
+          <span>Johar Town</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+    <!-- 10. Prof. Hamza Tariq -->
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Education</span>
+          <span class="status-verified"><i class="fa-regular fa-circle-check"></i> Verified</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">PH</div>
+          <div>
+            <h3 class="provider-name">Prof. Hamza Tariq</h3>
+            <p class="provider-skill">O &amp; A Levels Mathematics &amp; Physics Home Tuition</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">5.0</span>
+            <span class="review-count">(158 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 15,000 &ndash; 25,000 / mo</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>DHA</span>
+          <span>Clifton</span>
+          <span>PECHS</span>
+          <span>Bahadurabad</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+    <!-- 11. Miss Sana Farooq -->
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Education</span>
+          <span class="status-verified"><i class="fa-regular fa-circle-check"></i> Verified</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">MS</div>
+          <div>
+            <h3 class="provider-name">Miss Sana Farooq</h3>
+            <p class="provider-skill">Matric / FSc Science &amp; Spoken English Tutor</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">4.8</span>
+            <span class="review-count">(119 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 8,000 &ndash; 14,000 / mo</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>Gulshan-e-Iqbal</span>
+          <span>North Nazimabad</span>
+          <span>Johar Town</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+    <!-- 12. CodeKids & STEM Academy -->
+    <div class="provider-card">
+      <div class="card-body">
+        <div class="card-top-row">
+          <span class="cat-badge">Education</span>
+          <span class="status-verified"><i class="fa-regular fa-circle-check"></i> Verified</span>
+        </div>
+
+        <div class="provider-profile">
+          <div class="avatar-box">C&amp;</div>
+          <div>
+            <h3 class="provider-name">CodeKids &amp; STEM Academy</h3>
+            <p class="provider-skill">Python, Web Basics &amp; Entry Test (MDCAT/ECAT) Prep</p>
+          </div>
+        </div>
+
+        <hr class="provider-divider">
+
+        <div class="rating-price-row">
+          <div class="rating-info">
+            <i class="fa-solid fa-star star-icon"></i>
+            <span class="rating-score">4.7</span>
+            <span class="review-count">(94 reviews)</span>
+          </div>
+          <span class="price-pill">PKR 6,000 &ndash; 12,000 / mo</span>
+        </div>
+
+        <p class="areas-label"><i class="fa-solid fa-location-dot"></i> AREAS SERVED</p>
+        <div class="area-tags">
+          <span>F-7</span>
+          <span>DHA</span>
+          <span>Gulshan-e-Iqbal</span>
+          <span>Johar Town</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-outline">View Profile</button>
+        <button type="button" class="btn-solid">Book Now</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Providers Section Ends heree -->
+
+
+
+  <!-- Footer Starts heree -->
+
+<footer class="site-footer">
+  <div class="footer-container">
+
+ 
+    <div class="footer-top">
+  
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-badge">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <span class="logo-text">Sahulat<span class="logo-period">.</span></span>
+        </div>
+
+        <p class="footer-tagline">
+          Making everyday essentials effortless. Reliable home maintenance, healthcare access, instant bill payments, and quality education at your fingertips.
+        </p>
+
+        <div class="verified-badge">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>100% Verified Professionals</span>
+        </div>
+      </div>
+
+   
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>CATEGORIES</h4>
+          <ul>
+            <li><a href="#">Home Services</a></li>
+            <li><a href="#">Health &amp; Labs</a></li>
+            <li><a href="#">Bills &amp; Top-ups</a></li>
+            <li><a href="#">Education &amp; Tutors</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>COMPANY</h4>
+          <ul>
+            <li><a href="#">About Sahulat</a></li>
+            <li><a href="#">How it Works</a></li>
+            <li><a href="#">Become a Partner</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>SUPPORT &amp; LEGAL</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Safety Guidelines</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <hr class="footer-divider">
+
+ 
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 Sahulat Technologies. All rights reserved.</p>
+
+      <div class="footer-meta">
+        <span class="helpline">24/7 Helpline: <strong>0800-72485</strong></span>
+        <span class="cities">Karachi &bull; Lahore &bull; Islamabad</span>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+    <!-- Footer Ends heree -->
+
+</body>
+</html>
