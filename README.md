@@ -2,9 +2,6 @@
 
 Sahulat ("One app for everyday services") is a responsive front-end web application for discovering, comparing, and booking verified service professionals across Pakistan (Karachi, Lahore, and Islamabad).
 
-## Live Demo
-- **Live Link:** https://rabiazubair191.github.io/sahulat-web-ui/
-
 ## Pages Included
 
 ### `index.html` — Landing Page
